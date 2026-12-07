@@ -7,6 +7,8 @@ keep_vars = true
 binding = "KV"
 id = "743fca7e2051407ab88577abf0e32bdc"
 
+# trigger build for test worker
+
 
 
 
